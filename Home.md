@@ -2,11 +2,10 @@
 
 Direktorat yang menyediakan dan mengelola layanan Teknologi Informasi di lingkungan Teknologi Pendidikan ID. Berperan dalam mendukung aktivitas pembelajaran, penelitian dan eksperimen serta manajerial di lingkungan organisasi EDTECH-ID serta lembaga yang bekerjasama
 
-## Daftar Layanan DPTSI EDTECH-ID
+## [Daftar Layanan DPTSI EDTECH-ID](https://github.com/teknologi-pendidikan/dptsi/wiki/Layanan-DPTSI)
 
-1. EDTECH-ID
-2. Infrastruktur
-3. Administrasi
+1. [EDTECH-ID](https://github.com/teknologi-pendidikan/dptsi/wiki/Layanan-Email-&-Akun-EDTECH-ID#edtech-id)
+2. [Web Hosting](https://github.com/teknologi-pendidikan/dptsi/wiki/Layanan-Email-&-Akun-EDTECH-ID#edtech-id)
 
 ### EDTECH-ID
 
