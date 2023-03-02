@@ -1,4 +1,4 @@
-## Layanan EDTECH-ID (Azure Active Directory)
+## Akun EDTECH
 EDTECH-ID adalah sistem informasi layanan terpadu yang memberikan kemudahan akses akan informasi dan layanan bagi seluruh pengguna layanan Sistem Informasi Teknologi Pendidikan ID. Mekanisme akses EDTECH-ID berbasis single-sign-on yang memungkinkan pengguna hanya perlu satu kali login untuk dapat mengakses layanan sistem informasi Teknologi Pendidikan ID sesuai hak aksesnya.
 
 Dengan adanya EDTECH-ID maka untuk akses ke email EDTECH-ID beserta aplikasi lainnya cukup lewat [My Application Microsoft](https://myapplications.microsoft.com/) baik untuk email resmi maupun email anggota. Email EDTECH-ID menggunakan layanan email dari Microsoft Education dan juga aplikasi-aplikasi Google lainnya seperti Google Calendar, Drive, Docs dan Classroom.
@@ -7,7 +7,7 @@ Dengan adanya EDTECH-ID maka untuk akses ke email EDTECH-ID beserta aplikasi lai
 
 **Email Anggota EDTECH-ID** menggunakan layanan dengan akses terbatas pada komunikasi. Akun email anggota berupa `@member.teknologipendidikan.or.id`.
 
-### Permohonan Akun EDTECH-ID
+### Permohonan Akun
 1. Pendaftaran bagi staf tingkat satu dan dua maupun lembaga/unit kerja EDTECH-ID, silahkan download formulir pendaftaran yang sesuai:
    1. [Formulir Permohonan Email Personal](https://bits.ub.ac.id/wp-content/uploads/2023/02/form-email-pribadi-2023.docx)
    2. [Formulir Permohonan Email Institusi/Kegiatan](https://bits.ub.ac.id/wp-content/uploads/2023/02/Form-email-Lembaga-2023.docx)
@@ -15,7 +15,7 @@ Dengan adanya EDTECH-ID maka untuk akses ke email EDTECH-ID beserta aplikasi lai
    4. Diwajibkan untuk melampirkan fotokopi SK NIK sebagai bukti nomor identitas pada saat menyerahkan formulir pendaftaran ke Helpdesk DPTSI.
 2. Aktivasi email bagi anggota cukup lewat DPTSI-Center pada saat dilakukan pengangkatan anggota.
 
-## Layanan Infrastruktur Web Hosting
+## Web Hosting
 
 Layanan web hosting disediakan bagi lembaga/unit kerja resmi yang mempublikasikan informasinya masing-masing ke internet.
 
@@ -26,7 +26,7 @@ Batasan disk untuk masing-masing domain adalah sebesar 2 GB untuk masing-masing 
 * Sertifikat SSL (https)
 Mengenkripsi konten website dan membuat pengunjung website mengetahui jika website terpercaya dan aman.
 
-### Permohonan Web Hosting
+### Permohonan Hosting
 1. Pemohon mengisi formulir registrasi dan melengkapi persyaratan-persyaratan yang harus dipenuhi. Penjelasan tentang pengisian formulir bisa ditanyakan kepada Helpdesk DPTSI
    1. [Kontak Helpdesk STI](http://bits.ub.ac.id/kontak-kami/)
    2. [Download Formulir Permohonan Webhosting](https://bits.ub.ac.id/wp-content/uploads/2023/02/WEBHOSTING-2023.doc)
